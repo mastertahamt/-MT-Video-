@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="مَدى — منصة عربية لمشاهدة الفيديوهات ومشاركة إبداعك وتحقيق دخل من المشاهدات.">
+  <title>مَدى — فيديوهات تستحق وقتك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="مدى - الرئيسية"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 7.8c0-1.1 1.2-1.8 2.2-1.2l13 7.8a1.9 1.9 0 0 1 0 3.2l-13 7.8c-1 .6-2.2-.1-2.2-1.2V7.8Z" fill="currentColor"/><path d="M4 10.5v11" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span><span class="brand-name">مَدى</span></a>
+    <form class="search" id="search-form" role="search"><label class="sr-only" for="search-input">ابحث عن فيديو</label><input id="search-input" type="search" placeholder="ابحث عن فيديو أو صانع محتوى..." autocomplete="off"><button aria-label="بحث" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></button></form>
+    <div class="top-actions"><button class="icon-btn mobile-search" id="mobile-search-btn" aria-label="إظهار البحث"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></button><button class="upload-top" id="open-upload"><span>＋</span> أضف فيديو</button><button class="avatar" id="profile-btn" aria-label="الملف الشخصي">م</button></div>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="القائمة الرئيسية">
+      <nav class="side-nav">
+        <button class="nav-link active" data-view="home"><span class="nav-icon">⌂</span> الرئيسية</button>
+        <button class="nav-link" data-view="trending"><span class="nav-icon">↗</span> الرائج الآن</button>
+        <button class="nav-link" data-view="following"><span class="nav-icon">♡</span> أتابعهم</button>
+        <div class="side-divider"></div><p class="side-heading">مساحتك</p>
+        <button class="nav-link" data-view="studio"><span class="nav-icon">▤</span> استوديو المبدع</button>
+        <button class="nav-link" data-view="saved"><span class="nav-icon">▱</span> المحفوظات</button>
+      </nav>
+      <section class="earn-card"><div class="earn-icon">✦</div><h3>إبداعك له قيمة</h3><p>شارك فيديوهاتك وابدأ رحلتك نحو تحقيق الدخل.</p><button id="earn-more">اكتشف المزيد <span>←</span></button></section>
+      <div class="sidebar-footer"><span>© 2025 مَدى</span><a href="#about">عن المنصة</a><a href="#help">المساعدة</a></div>
+    </aside>
+    <main class="main-content" id="main-content">
+      <section class="hero" id="hero"><div class="hero-copy"><span class="eyebrow"><i></i> مساحة عربية للإبداع</span><h1>كل حكاية تستحق<br>أن <span>تُشاهَد.</span></h1><p>اكتشف محتوى يلهمك، وشارك لحظاتك مع مجتمع عربي يصنع الفرق.</p><div class="hero-actions"><button class="primary-btn" id="hero-upload">ابدأ بالنشر <span>←</span></button><button class="text-btn" id="explore-btn">استكشف الفيديوهات <span>↓</span></button></div></div><div class="hero-art" aria-hidden="true"><div class="art-glow"></div><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-play"><svg viewBox="0 0 32 32"><path d="M11 7.8c0-1.1 1.2-1.8 2.2-1.2l13 7.8a1.9 1.9 0 0 1 0 3.2l-13 7.8c-1 .6-2.2-.1-2.2-1.2V7.8Z" fill="currentColor"/></svg></div><span class="art-tag tag-top">أفكار جديدة</span><span class="art-tag tag-bottom">من هنا تبدأ</span><div class="art-spark">✳</div></div><div class="hero-count"><strong>مساحة للجميع</strong><span>شاهد • شارك • أبدع</span></div></section>
+      <section class="feed-section" id="feed-section"><div class="section-heading"><div><span class="section-kicker">مختار لك</span><h2 id="feed-title">اكتشف الفيديوهات</h2></div><button class="view-all" id="view-all">عرض الكل <span>←</span></button></div><div class="categories" id="categories" aria-label="تصنيف الفيديوهات"><button class="category active" data-category="الكل">الكل</button><button class="category" data-category="تقنية">تقنية</button><button class="category" data-category="سفر">سفر</button><button class="category" data-category="طبخ">طبخ</button><button class="category" data-category="تعليم">تعليم</button><button class="category" data-category="حياة">حياة</button><button class="category" data-category="فن">فن</button></div><div class="video-grid" id="video-grid" aria-live="polite"></div><div class="empty-state hidden" id="empty-state"><span>⌕</span><h3>لم نعثر على فيديوهات</h3><p>جرّب البحث بكلمات مختلفة أو اختر تصنيفاً آخر.</p><button class="text-btn" id="reset-filters">عرض كل الفيديوهات</button></div><button class="load-more" id="load-more">اكتشف المزيد <span>↓</span></button></section>
+      <section class="creator-strip"><div class="creator-copy"><span class="section-kicker">لصنّاع المحتوى</span><h2>فكرتك القادمة<br>قد تغيّر كل شيء.</h2><p>ابدأ قناتك اليوم. انشر ما تحب، تابع تفاعل جمهورك، واكتشف فرص تحقيق الدخل.</p><button class="primary-btn" id="creator-upload">أنشئ قناتك <span>←</span></button></div><div class="creator-stats"><div class="stat-orbit"><div class="orbit-dot"></div><div class="stat-center"><span>✦</span><small>إبداعك<br>يستحق</small></div><div class="orbit-label label-a">انشر بحريّة</div><div class="orbit-label label-b">نمّ جمهورك</div><div class="orbit-label label-c">اربح من مشاهداتك</div></div></div></section>
+      <footer class="page-footer"><span>مَدى — منصة عربية لصنّاع المحتوى والمشاهدين.</span><span>صُنع بشغف في العالم العربي <b>♥</b></span></footer>
+    </main>
+  </div>
+  <dialog class="modal" id="video-modal"><button class="modal-close" data-close aria-label="إغلاق">×</button><div class="player-wrap"><video id="video-player" controls playsinline></video></div><div class="video-details"><span class="video-category" id="modal-category"></span><h2 id="modal-title"></h2><div class="modal-meta"><span id="modal-creator"></span><span id="modal-views"></span></div><p id="modal-description"></p><button class="follow-btn" id="follow-btn">＋ متابعة القناة</button></div></dialog>
+  <dialog class="modal upload-modal" id="upload-modal"><button class="modal-close" data-close aria-label="إغلاق">×</button><div class="upload-content"><span class="section-kicker">مساحة المبدعين</span><h2>شارك قصتك مع العالم.</h2><p class="upload-intro">كل بداية عظيمة تبدأ بفكرة وفيديو.</p><form id="upload-form"><label class="drop-zone" for="video-file"><span class="upload-symbol">↑</span><strong id="file-prompt">اسحب الفيديو إلى هنا أو اختر ملفاً</strong><small>MP4 أو WebM · حتى 100 ميغابايت في هذا النموذج</small><input type="file" id="video-file" accept="video/mp4,video/webm,video/quicktime" hidden></label><div class="form-row"><label>عنوان الفيديو<input id="upload-title" type="text" placeholder="اكتب عنواناً جذاباً" maxlength="90" required></label><label>التصنيف<select id="upload-category"><option>حياة</option><option>تقنية</option><option>سفر</option><option>طبخ</option><option>تعليم</option><option>فن</option></select></label></div><label class="description-label">وصف الفيديو<textarea id="upload-description" rows="3" placeholder="أخبرنا المزيد عن فيديوك..."></textarea></label><p class="demo-notice">تنبيه: هذا نموذج تجريبي؛ لا يتم رفع الفيديو إلى خادم أو نشره علناً.</p><button class="primary-btn submit-upload" type="submit">معاينة الفيديو <span>←</span></button></form></div></dialog>
+  <dialog class="modal studio-modal" id="studio-modal"><button class="modal-close" data-close aria-label="إغلاق">×</button><div class="studio-content"><span class="section-kicker">لوحة المبدع</span><h2>استوديو المبدع</h2><p>نظرة سريعة على أداء قناتك — أرقام توضيحية للتجربة.</p><div class="studio-metrics"><div><span>إجمالي المشاهدات</span><strong>١٢٬٤٨٠</strong><small>↑ ١٨٪ هذا الشهر</small></div><div><span>المتابعون</span><strong>٣٨٦</strong><small>مجتمعك ينمو</small></div><div><span>أرباح تقديرية</span><strong>١٢٫٤٨ <i>ر.س</i></strong><small>تقدير تجريبي فقط</small></div></div><div class="studio-note"><span>✦</span><p>تحقيق الدخل المعروض هنا توضيحي فقط. لا توجد مدفوعات أو أرباح فعلية في هذا النموذج.</p></div><button class="primary-btn" id="studio-upload">أضف فيديوك الأول <span>←</span></button></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
